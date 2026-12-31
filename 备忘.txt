@@ -1,0 +1,35 @@
+【OmniBox 爬虫技能 omnibox-spider —— 项目内安装说明（2026-12-31）】
+
+■ 安装位置（仅本项目生效）
+D:\code\vscode_ai_omnibox_spider\.agents\skills\omnibox-spider\
+  ├─ SKILL.md        （约 74 KB，frontmatter name: omnibox-spider）
+  ├─ README.md
+  ├─ LICENSE
+  └─ references\     （27 篇参考文档）
+  共 30 个文件，逐文件 SHA-256 与上游仓库一致。
+
+■ 来源
+仓库：https://github.com/Silent1566/OmniBox-Spider-Skills.git
+分支 main，安装时最新提交 fca4e0b（2026-05-07）
+
+■ 安装 / 更新方式（覆盖重装即可）
+1) git clone --depth 1 https://github.com/Silent1566/OmniBox-Spider-Skills.git <临时目录>
+2) 把 SKILL.md、README.md、LICENSE、references\ 复制到 .agents\skills\omnibox-spider\ 覆盖（跳过 .git）
+3) 删除临时目录
+
+■ 作用域
+- 只在项目 D:\code\vscode_ai_omnibox_spider 内自动加载；项目级约定路径为 <项目根>\.agents\skills\<技能名>\
+- 全局 C:\Users\dell\.agents\skills\ 下没有 omnibox-spider（已移除），其它项目不会加载到它
+
+■ 触发方式
+在本项目里提到“写 OmniBox 爬虫”“OmniBox 爬虫源”“修改爬虫脚本”“OmniBox 脚本”等需求时，会自动加载该技能（omnibox-spider）。
+
+■ 技能强制规则（摘要）
+- handler 统一签名：(params, context)
+- play 优先返回 { urls, flag, header, parse, danmaku }
+- 每次改动脚本必须升级 @version；新建脚本必须补 @downloadURL
+- 改完必须静态检查（JS 用 node --check，Python 用 python -m py_compile），并做关键路径回归检查（detail / vod_play_sources / play）
+
+■ 注意事项
+- SKILL.md 开头提到“先读一次记忆（如当天 daily memory）”，本地没有对应 memory 目录时会跳过，不影响正常使用。
+- 项目目前没有 .gitignore，.agents\ 会出现在 git 未跟踪文件里；如果不想提交技能目录，可在 .gitignore 加一行 .agents/
