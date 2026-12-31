@@ -1,9 +1,8 @@
-// @name 电影人生
-// @author 梦
+// @name hh-电影人生
 // @description 页面解析：已接入；播放优先直解析，失败后 SDK 嗅探，再失败交给播放器嗅探
 // @dependencies cheerio
-// @version 1.1.4
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%94%B5%E5%BD%B1%E4%BA%BA%E7%94%9F.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%94%B5%E5%BD%B1%E4%BA%BA%E7%94%9F.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");

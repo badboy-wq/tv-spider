@@ -1,9 +1,8 @@
-// @name 热播
-// @author 
+// @name hh-热播
 // @description 刮削：支持，弹幕：支持，嗅探：支持
 // @dependencies: axios, crypto-js
-// @version 1.0.5
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%83%AD%E6%92%AD.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%83%AD%E6%92%AD.js
 
 /**
  * OmniBox 爬虫脚本 - 热播（APP 接口）

@@ -1,9 +1,8 @@
-// @name 布布影视2
-// @author W.Q, @wujiwanmei, @lucky_TJQ, tcxp, @shortai, 梦
+// @name hh-布布影视2
 // @description 刮削：支持，弹幕：支持，嗅探：支持
 // @dependencies: axios, crypto
-// @version 1.0.6
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%B8%83%E5%B8%83%E5%BD%B1%E8%A7%862.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%B8%83%E5%B8%83%E5%BD%B1%E8%A7%862.js
 
 /**
  * ============================================================================

@@ -1,9 +1,8 @@
-// @name Gimy剧迷
-// @author 梦
+// @name hh-Gimy剧迷
 // @description 影视站：Gimy / gimy.now / gimyai.tw，支持首页、分类、详情、搜索与播放页嗅探
 // @dependencies cheerio,@types/opencc-js
-// @version 1.2.8
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-Gimy%E5%89%A7%E8%BF%B7.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-Gimy%E5%89%A7%E8%BF%B7.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");

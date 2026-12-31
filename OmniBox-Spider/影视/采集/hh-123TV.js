@@ -1,9 +1,8 @@
-// @name 123TV
-// @author 
+// @name hh-123TV
 // @description 刮削：支持，弹幕：支持，嗅探：支持，广告：菠菜
 // @dependencies: axios
-// @version 1.0.7
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-123TV.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-123TV.js
 
 /**
  * ============================================================================

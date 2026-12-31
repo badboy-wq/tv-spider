@@ -1,9 +1,8 @@
-// @name 毒舌影视
-// @author 梦
+// @name hh-毒舌影视
 // @description 影视站：https://www.xnhrsb.com/ ，支持首页、分类、详情、搜索与播放
 // @dependencies cheerio
-// @version 1.0.5
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%AF%92%E8%88%8C%E5%BD%B1%E8%A7%86.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%AF%92%E8%88%8C%E5%BD%B1%E8%A7%86.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");

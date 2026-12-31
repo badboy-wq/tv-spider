@@ -1,8 +1,7 @@
-// @name 蛋蛋鱼
-// @author 梦
+// @name hh-蛋蛋鱼
 // @description 页面解析：首页/分类/详情已接入；搜索直接走 ymck 聚合兜底；播放优先解析 yuplayer 接口并还原真实直链，失败时再回退 SDK 嗅探
-// @version 1.4.5
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E8%9B%8B%E8%9B%8B%E9%B1%BC.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E8%9B%8B%E8%9B%8B%E9%B1%BC.js
 // @dependencies axios,cheerio
 
 const axios = require("axios");

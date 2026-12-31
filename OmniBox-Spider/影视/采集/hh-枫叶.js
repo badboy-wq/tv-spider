@@ -1,9 +1,8 @@
-// @name 枫叶
-// @author 梦
+// @name hh-枫叶
 // @description 影视站：支持首页、分类、详情、搜索与播放，补齐刮削、弹幕，基于 https://www.budaichuchen.net
 // @dependencies cheerio
-// @version 1.2.3
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%9E%AB%E5%8F%B6.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%9E%AB%E5%8F%B6.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");

@@ -1,8 +1,7 @@
-// @name 电影天堂
-// @author 
+// @name hh-电影天堂
 // @description 刮削：支持，弹幕：支持，嗅探：支持
-// @version 1.0.8
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%94%B5%E5%BD%B1%E5%A4%A9%E5%A0%82.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%94%B5%E5%BD%B1%E5%A4%A9%E5%A0%82.js
 const OmniBox = require("omnibox_sdk");
 
 // ==================== 配置区域 ====================

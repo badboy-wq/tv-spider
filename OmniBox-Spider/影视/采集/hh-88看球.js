@@ -1,7 +1,7 @@
-// @name 88看球
+// @name hh-88看球
 // @dependencies: axios, cheerio, crypto-js
-// @version 1.1.2
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-88%E7%9C%8B%E7%90%83.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-88%E7%9C%8B%E7%90%83.js
 /**
  * 刮削：不支持
  * 弹幕：不支持

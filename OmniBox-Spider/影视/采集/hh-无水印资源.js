@@ -1,8 +1,7 @@
-// @name 无水印资源
-// @author 
+// @name hh-无水印资源
 // @description 刮削：不支持，弹幕：不支持，嗅探：不支持，搜索：不支持，筛选：支持
-// @version 1.1.0
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%97%A0%E6%B0%B4%E5%8D%B0%E8%B5%84%E6%BA%90.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%97%A0%E6%B0%B4%E5%8D%B0%E8%B5%84%E6%BA%90.js
 // @indexs 0
 
 /**

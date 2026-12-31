@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
-# @name 木兮
-# @author 梦
+# @name hh-木兮
 # @description 影视站：https://film.symx.club ，Python版，接入首页、分类、搜索、详情与播放签名链路
-# @version 1.2.16
-# @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%9C%A8%E5%85%AE.py
+# @version 1.0.0
+# @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%9C%A8%E5%85%AE.py
 # @dependencies cloudscraper,curl_cffi,Pillow,ddddocr,pycryptodome
 
 import asyncio

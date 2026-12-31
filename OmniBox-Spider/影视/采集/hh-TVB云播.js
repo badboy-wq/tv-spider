@@ -1,9 +1,8 @@
-// @name TVB云播
-// @author 
+// @name hh-TVB云播
 // @description 刮削：支持，弹幕：支持，嗅探：支持，滑块验证：支持
 // @dependencies: axios, cheerio, crypto
-// @version 1.2.2
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-TVB%E4%BA%91%E6%92%AD.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-TVB%E4%BA%91%E6%92%AD.js
 
 
 /**

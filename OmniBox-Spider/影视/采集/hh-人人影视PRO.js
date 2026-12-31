@@ -1,9 +1,8 @@
-// @name 人人影视PRO
-// @author 梦
+// @name hh-人人影视PRO
 // @description 页面解析：首页/分类/播放页已接入；播放页直接解析 Artplayer 的 m3u8 地址与剧集列表
 // @dependencies cheerio
-// @version 1.1.3
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E4%BA%BA%E4%BA%BA%E5%BD%B1%E8%A7%86PRO.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E4%BA%BA%E4%BA%BA%E5%BD%B1%E8%A7%86PRO.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");

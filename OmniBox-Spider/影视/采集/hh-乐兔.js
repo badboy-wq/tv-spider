@@ -1,9 +1,8 @@
-// @name 乐兔
-// @author 
+// @name hh-乐兔
 // @description 刮削：支持，弹幕：支持，嗅探：支持，广告：有
 // @dependencies: axios, cheerio
-// @version 1.1.2
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E4%B9%90%E5%85%94.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E4%B9%90%E5%85%94.js
 
 const axios = require("axios");
 const http = require("http");

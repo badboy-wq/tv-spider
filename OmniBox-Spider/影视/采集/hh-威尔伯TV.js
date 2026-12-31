@@ -1,9 +1,8 @@
-// @name 威尔伯TV
-// @author 梦
+// @name hh-威尔伯TV
 // @description 刮削：已接入，弹幕：未接入，嗅探：直接返回 play.modujx11.com 直链
 // @dependencies cheerio
-// @version 1.0.11
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%A8%81%E5%B0%94%E4%BC%AFTV.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%A8%81%E5%B0%94%E4%BC%AFTV.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");

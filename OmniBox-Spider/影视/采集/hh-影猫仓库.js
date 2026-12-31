@@ -1,10 +1,9 @@
-// @name 影猫仓库
-// @author 
+// @name hh-影猫仓库
 // @description 刮削：支持，弹幕：支持，嗅探：支持，并发：安全
 // @description 03 + 开心 + 真狼 (并发解析)
 // @dependencies: axios, crypto, cheerio, http, https
-// @version 1.0.2
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%BD%B1%E7%8C%AB%E4%BB%93%E5%BA%93.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%BD%B1%E7%8C%AB%E4%BB%93%E5%BA%93.js
 
 const axios = require("axios");
 const cheerio = require("cheerio");

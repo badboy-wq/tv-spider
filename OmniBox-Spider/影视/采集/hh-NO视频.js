@@ -1,8 +1,8 @@
-// @name NO视频
+// @name hh-NO视频
 // @description NO视频 - https://www.novipnoad.net/ 海外剧集电影采集站
 // @dependencies cheerio
-// @version 1.0.4
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-NO%E8%A7%86%E9%A2%91.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-NO%E8%A7%86%E9%A2%91.js
 
 const cheerio = require("cheerio");
 const OmniBox = require("omnibox_sdk");

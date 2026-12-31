@@ -1,8 +1,7 @@
-// @name 耐视点播
-// @author 梦
+// @name hh-耐视点播
 // @description 页面解析：https://nsvod.me，支持首页、分类、搜索、详情与播放页解析
-// @version 1.0.5
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E8%80%90%E8%A7%86%E7%82%B9%E6%92%AD.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E8%80%90%E8%A7%86%E7%82%B9%E6%92%AD.js
 // @dependencies cheerio
 
 const OmniBox = require("omnibox_sdk");

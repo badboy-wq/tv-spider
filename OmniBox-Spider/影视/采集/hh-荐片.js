@@ -1,8 +1,7 @@
-// @name 荐片APP
-// @author 
+// @name hh-荐片
 // @description 刮削：支持，弹幕：支持，嗅探：支持
-// @version 1.1.4
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E8%8D%90%E7%89%87.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E8%8D%90%E7%89%87.js
 /**
  * ============================================================================
  * 荐片APP - OmniBox 爬虫脚本

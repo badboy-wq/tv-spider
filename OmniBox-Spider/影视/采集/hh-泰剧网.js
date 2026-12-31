@@ -1,9 +1,8 @@
-// @name 泰剧网
-// @author 梦
+// @name hh-泰剧网
 // @description 页面解析：分类/详情/播放已接入；播放页直接解析 playUrls 多线路 m3u8
 // @dependencies cheerio
-// @version 1.2.2
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%B3%B0%E5%89%A7%E7%BD%91.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%B3%B0%E5%89%A7%E7%BD%91.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");

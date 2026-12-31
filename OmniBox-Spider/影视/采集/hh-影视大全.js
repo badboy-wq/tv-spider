@@ -1,8 +1,7 @@
-// @name 影视大全
-// @author 梦
+// @name hh-影视大全
 // @description 影视站：https://www.iysdq.tv ，支持首页、分类、搜索、详情与播放解析
-// @version 1.0.4
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%BD%B1%E8%A7%86%E5%A4%A7%E5%85%A8.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%BD%B1%E8%A7%86%E5%A4%A7%E5%85%A8.js
 // @dependencies cheerio
 
 const OmniBox = require("omnibox_sdk");

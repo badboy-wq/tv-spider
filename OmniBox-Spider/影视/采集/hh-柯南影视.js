@@ -1,7 +1,7 @@
-// @name 柯南影视
+// @name hh-柯南影视
 // @description 接口解析：https://www.knvod.com，支持首页、分类、搜索、详情与播放解析
-// @version 1.0.4
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%9F%AF%E5%8D%97%E5%BD%B1%E8%A7%86.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%9F%AF%E5%8D%97%E5%BD%B1%E8%A7%86.js
 // @dependencies crypto-js
 
 const OmniBox = require("omnibox_sdk");

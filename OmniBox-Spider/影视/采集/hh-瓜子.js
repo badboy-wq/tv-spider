@@ -1,9 +1,8 @@
-// @name 瓜子APP
-// @author 
+// @name hh-瓜子
 // @description 刮削：支持，弹幕：支持，嗅探：支持
-// @version 1.1.2
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%93%9C%E5%AD%90.js
 // @dependencies: axios, crypto
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%93%9C%E5%AD%90.js
 
 /**
  * ============================================================================

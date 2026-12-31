@@ -1,8 +1,7 @@
-// @name 四万影视
-// @author 梦
+// @name hh-四万影视
 // @description 站点接口源：直接走 40000.me 的 /api/maccms，支持分类、详情、搜索、播放
-// @version 1.2.3
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%9B%9B%E4%B8%87%E5%BD%B1%E8%A7%86.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%9B%9B%E4%B8%87%E5%BD%B1%E8%A7%86.js
 // @dependencies axios
 
 const axios = require("axios");

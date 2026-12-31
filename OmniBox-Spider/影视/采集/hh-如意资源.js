@@ -1,8 +1,7 @@
-// @name 如意资源
-// @author 
+// @name hh-如意资源
 // @description 刮削：支持，弹幕：支持，嗅探：支持，类型筛选：支持
-// @version 1.0.4
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%A6%82%E6%84%8F%E8%B5%84%E6%BA%90.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%A6%82%E6%84%8F%E8%B5%84%E6%BA%90.js
 
 const OmniBox = require("omnibox_sdk");
 

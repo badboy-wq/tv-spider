@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
-# @name 低端影视
-# @author 梦
+# @name hh-低端影视
 # @description 影视站：https://ddys.io ，Python版，支持首页分类、分类列表、搜索、详情与播放
-# @version 1.0.14
-# @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E4%BD%8E%E7%AB%AF%E5%BD%B1%E8%A7%86.py
+# @version 1.0.0
+# @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E4%BD%8E%E7%AB%AF%E5%BD%B1%E8%A7%86.py
 # @dependencies requests,lxml
 
 import concurrent.futures

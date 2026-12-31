@@ -1,9 +1,8 @@
-// @name 爱奇艺资源站(MacCMS API)-增强版
-// @author OpenClaw Bingbu + 梦
+// @name hh-爱奇艺资源站
 // @description 刮削：支持，弹幕：支持，嗅探：支持，广告：菠菜
 // @dependencies: axios
-// @version 1.1.4
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%88%B1%E5%A5%87%E8%89%BA%E8%B5%84%E6%BA%90%E7%AB%99.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%88%B1%E5%A5%87%E8%89%BA%E8%B5%84%E6%BA%90%E7%AB%99.js
 
 /**
  * ============================================================================

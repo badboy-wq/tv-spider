@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
-# @name 808影视
-# @author OmniBox-Spider
+# @name hh-808影视
 # @description 影视站：https://www.ztzssz.com，支持首页、分类筛选、搜索、详情与直链播放
-# @version 1.0.2
-# @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-808%E5%BD%B1%E8%A7%86.py
+# @version 1.0.0
+# @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-808%E5%BD%B1%E8%A7%86.py
 # @dependencies lxml
 
 import base64

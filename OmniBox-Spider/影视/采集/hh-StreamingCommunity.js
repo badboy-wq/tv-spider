@@ -1,9 +1,8 @@
-// @name StreamingCommunity
-// @author 梦
+// @name hh-StreamingCommunity
 // @description 意大利 StreamingCommunity 站点，支持电影/剧集、季集详情、VixCloud 播放下钻与 SDK 嗅探兜底
 // @dependencies: axios
-// @version 1.1.4
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-StreamingCommunity.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-StreamingCommunity.js
 
 const axios = require("axios");
 const OmniBox = require("omnibox_sdk");

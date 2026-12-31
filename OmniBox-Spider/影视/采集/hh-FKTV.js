@@ -1,9 +1,8 @@
-// @name FKTV
-// @author 梦
+// @name hh-FKTV
 // @description 刮削：已接入，弹幕：未接入，嗅探：按官方 POST 播放接口直链优先（失败时页面回退）
 // @dependencies cheerio
-// @version 1.2.7
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-FKTV.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-FKTV.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");

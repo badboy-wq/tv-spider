@@ -1,6 +1,6 @@
-// @name HDmoli
-// @version 1.0.10
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-HDmoli.js
+// @name hh-HDmoli
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-HDmoli.js
 // @dependencies cheerio
 
 const OmniBox = require("omnibox_sdk");

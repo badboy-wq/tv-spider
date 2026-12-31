@@ -1,9 +1,8 @@
-// @name 小黑米
-// @author 梦
+// @name hh-小黑米
 // @description 影视站：https://xiaoheimi.cc/ ，支持首页、分类、详情、搜索与播放（直链提取）
 // @dependencies cheerio
-// @version 1.0.4
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%B0%8F%E9%BB%91%E7%B1%B3.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%B0%8F%E9%BB%91%E7%B1%B3.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");

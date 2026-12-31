@@ -1,8 +1,7 @@
-// @name 金牌
-// @author 梦
+// @name hh-金牌
 // @description API 站：https://m.jiabaide.cn，支持首页、分类、搜索、详情与播放解析
-// @version 1.1.7
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E9%87%91%E7%89%8C.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E9%87%91%E7%89%8C.js
 // @dependencies crypto-js
 
 const OmniBox = require("omnibox_sdk");

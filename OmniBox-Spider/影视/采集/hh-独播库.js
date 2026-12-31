@@ -1,9 +1,8 @@
-// @name 独播库
-// @author @caipeibin
+// @name hh-独播库
 // @description 
 // @dependencies: axios
-// @version 1.1.3
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%8B%AC%E6%92%AD%E5%BA%93.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E7%8B%AC%E6%92%AD%E5%BA%93.js
 
 
 /** 

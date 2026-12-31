@@ -1,9 +1,8 @@
-// @name 新韩剧网
-// @author Monica
+// @name hh-新韩剧网
 // @description 刮削：支持，弹幕：支持，嗅探：支持
 // @dependencies: cheerio, crypto-js
-// @version 1.1.4
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%96%B0%E9%9F%A9%E5%89%A7%E7%BD%91.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%96%B0%E9%9F%A9%E5%89%A7%E7%BD%91.js
 
 const OmniBox = require("omnibox_sdk");
 const cheerio = require("cheerio");

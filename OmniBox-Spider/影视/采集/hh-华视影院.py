@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
-# @name 华视影院
-# @author 梦
+# @name hh-华视影院
 # @description 影视站：https://huavod.com ，Python版；首页返回站点推荐卡片，搜索需验证码校验，支持详情与播放解析
-# @version 1.0.30
-# @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%8D%8E%E8%A7%86%E5%BD%B1%E9%99%A2.py
+# @version 1.0.0
+# @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%8D%8E%E8%A7%86%E5%BD%B1%E9%99%A2.py
 
 import json
 import os

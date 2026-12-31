@@ -1,13 +1,13 @@
 /**
- * @name 歪比巴卜
+ * @name hh-歪比巴卜
  * @key wbbb
  * @type 4
  * @api /video/wbbb
  * @searchable 1
  * @quickSearch 1
  * @changeable 0
- * @version 1.0.9
- * @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%AD%AA%E6%AF%94%E5%B7%B4%E5%8D%9C.js
+ * @version 1.0.0
+ * @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E6%AD%AA%E6%AF%94%E5%B7%B4%E5%8D%9C.js
  */
 
 let OmniBox;

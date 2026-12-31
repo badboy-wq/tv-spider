@@ -1,9 +1,8 @@
-// @name LIBVIO
-// @author 梦
+// @name hh-LIBVIO
 // @description 刮削：已接入，弹幕：已接入，嗅探：不需要（直链优先，支持网盘线路展开）
 // @dependencies
-// @version 1.5.10
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-LIBVIO.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-LIBVIO.js
 
 const http = require("http");
 const https = require("https");

@@ -1,7 +1,7 @@
-// @name 太二影视
+// @name hh-太二影视
 // @description 太二追剧页面解析，支持首页、分类、搜索、详情、多线路播放和嗅探兜底
-// @version 1.0.2
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%A4%AA%E4%BA%8C%E5%BD%B1%E8%A7%86.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%A4%AA%E4%BA%8C%E5%BD%B1%E8%A7%86.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");

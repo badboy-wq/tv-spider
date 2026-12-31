@@ -1,7 +1,7 @@
-// @name 多瑙影院
+// @name hh-多瑙影院
 // @description 页面解析：https://dnvod.org，支持首页、筛选分类、搜索、详情、多线路直连与嗅探兜底
-// @version 1.0.2
-// @downloadURL https://gitee.com/badboy-test/ai_omnibox_spider/raw/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%A4%9A%E7%91%99%E5%BD%B1%E9%99%A2.js
+// @version 1.0.0
+// @downloadURL https://raw.githubusercontent.com/badboy-wq/tv-spider/master/OmniBox-Spider/%E5%BD%B1%E8%A7%86/%E9%87%87%E9%9B%86/hh-%E5%A4%9A%E7%91%99%E5%BD%B1%E9%99%A2.js
 
 const OmniBox = require("omnibox_sdk");
 const runner = require("spider_runner");
